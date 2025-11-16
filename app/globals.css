@@ -1,26 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Unbounded:wght@200..900&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+@import "remixicon/fonts/remixicon.css";
 @import "tailwindcss";
 
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --prim-color:#6118Bf;
+  --white-color:#fff;
+  --black-color:#000;
+  --unbounded:"Unbounded", sans-serif;
+  --Merienda:"Merienda", cursive;
+
+  --transition-regular:0.3s;
+  --transition-slow:0.6s;
+ 
+}
+.Unbounded{
+  font-family: var(--Unbounded);
+}
+.Merienda{
+font-family: var(--Merienda);
+}
+body{
+  background-color: #090a0b;
+  color: var(--white-color);
+
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+/* Hero */
+.dropdown-scrollbar{
+
+  scrollbar-width: thin;
+  scrollbar-color:#6118BF #00000000 ;
+}
+.hero{
+  position: relative;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+.hero::after{
+  content: '';
+  position: absolute;
+  top: -20%;
+  right: 0;
+  transform: rotate(15deg);
+  width: 50%;
+  height: 800px;
+  border-radius: 50px;
+  background-color:#1f4ad638 ;
+  z-index: -1;
+}
+
+.hero-image{
+  overflow: hidden;
+  width: 80%;
+  height: 650px;
+  border-radius: 5%;
+  background-image: url(../public/Hero.webp);
+  background-repeat: no-repeat;
+  position: relative;
+}
+.hero-image::after{
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg,#462880d5,#8e2dede2);
+  z-index: -1;
+}
+.job-offer-span1,
+.job-offer-span2,
+.job-offer-span3,
+.job-offer-span4{
+  animation: Anim 2s infinite forwards linear;
+}
+.job-offer-span2{
+  animation-delay: 0.1s;
+}
+.job-offer-span3{
+  animation-delay: 0.5s;
+}
+.job-offer-span4{
+  animation-delay: 0.6s;
+}
+@keyframes  Anim {
+  0%{
+    transform: translateY(-5px);
+  }
+  50%{
+    transform: translateY(0px) ;
+  }
+  100%{
+    transform: translateY(-5px);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* MQ SECTION */
+
+@media (max-width:991px) {
+  .hero-image{
+    width: 80%;
+    background-size: 90%;
+    background-position: left center;
+  }
+  .hero:after{
+ right: 20%;
+ width: 55%;
+ height: 100%;
+  }
+}
+@media (max-width:575px){
+  .hero-image{
+    width: 100%;
+    height: 600px;
+    background-size: 100%;
+    background-position: bottom center;
+  }
+  .hero:after{
+    right:28% ;
+    width: 70%;
+    height: 100%;
+  }
+}
+
+/* Marquee */
+.marquee{ position: relative; overflow: hidden; }
+.marquee__inner{ display: flex; width: max-content; animation: marqueeAnim 20s linear infinite; gap: 2rem; }
+@keyframes marqueeAnim {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
 }

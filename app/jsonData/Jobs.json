@@ -1,0 +1,48 @@
+[
+  {
+    "id": "job-1",
+    "title": "Frontend Developer",
+    "company": "TechNova",
+    "location": "San Francisco, CA",
+    "category": "Engineering",
+    "experienceLevel": "Mid",
+    "salaryMin": 90000,
+    "salaryMax": 120000,
+    "description": "Build modern UI with React, TypeScript, and Tailwind. Collaborate with design and backend teams.",
+    "postedAt": "2025-10-01T10:00:00.000Z"
+  },
+  {
+    "id": "job-2",
+    "title": "Backend Engineer",
+    "company": "DataForge",
+    "location": "Remote",
+    "category": "Engineering",
+    "experienceLevel": "Senior",
+    "salaryMin": 110000,
+    "salaryMax": 150000,
+    "description": "Design and implement scalable Node.js services and databases. Experience with Prisma is a plus.",
+    "postedAt": "2025-10-10T12:00:00.000Z"
+  },
+  {
+    "id": "job-3",
+    "title": "Product Designer",
+    "company": "FlowLabs",
+    "location": "New York, NY",
+    "category": "Design",
+    "experienceLevel": "Junior",
+    "salaryMin": 70000,
+    "salaryMax": 95000,
+    "description": "Craft beautiful, accessible interfaces. Work closely with product and engineering.",
+    "postedAt": "2025-10-15T08:30:00.000Z"
+  },
+  {
+    "id": "job-1762096369948",
+    "postedAt": "2025-11-02T15:12:49.948Z",
+    "title": "Full stack web-Developer",
+    "company": "Wipro",
+    "location": "Delhi",
+    "category": "IT",
+    "experienceLevel": "Senior",
+    "description": "We are looking for a passionate and skilled [Role Name] to join our dynamic team. The ideal candidate will be responsible for [brief overview of responsibilities]. You’ll work closely with cross-functional teams to deliver high-quality results and contribute to the growth of our organization."
+  }
+]
